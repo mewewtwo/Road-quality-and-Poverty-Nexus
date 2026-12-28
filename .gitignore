@@ -1,0 +1,14 @@
+# Only the two prepared model inputs belong in data/
+/data/*
+!/data/barangay_analysis.csv.gz
+!/data/municipal_models.csv.gz
+/output/
+/code/pipeline/data/
+/code/pipeline/outputs/
+/code/figures/inputs/
+/code/figures/figures/
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+/code/figures/previews/

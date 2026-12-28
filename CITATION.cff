@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+type: software
+message: "Cite the replication code and derived datasets with the commit used. See code/pipeline/INPUTS.md for original source credits."
+title: "Replication code and data for Do Better Roads Reduce Poverty: Evidence from a Developing Country Context"
+authors:
+  - name: "Road Quality and Poverty Nexus contributors"
+repository-code: "https://github.com/mewewtwo/Road-quality-and-Poverty-Nexus"
+license: CC-BY-4.0
