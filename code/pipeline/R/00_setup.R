@@ -88,7 +88,12 @@ IMPACT_DRAWS <- 1000000L
 MORAN_PERM   <- 999
 MC_DRAWS     <- 120
 
-# Scenario standard deviations in poverty-rate units. These differ from municipal RMSE.
+# Scenario SDs use the ADB validation RMSEs for the AI model divided by 100.
+# ADB (2021), Mapping the Spatial Distribution of Poverty Using Satellite
+# Imagery in the Philippines, Table 5.4, p. 41.
+# https://www.adb.org/sites/default/files/publication/682851/mapping-poverty-satellite-imagery-philippines.pdf#page=53
+# ADB used city and municipal poverty rates in 2012 and 2015 and provincial
+# rates in 2018. We use these scales to test sensitivity. Cell-level RMSE is unknown.
 NOISE_SD <- c(`2012` = 0.1330, `2015` = 0.1248, `2018` = 0.2264)
 
 # MC_ERR_CORR: correlation between the 2015 and 2018 measurement-error shocks.

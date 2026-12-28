@@ -1,8 +1,24 @@
 cff-version: 1.2.0
 type: software
+version: "1.0.0"
 message: "Cite the replication code and derived datasets with the commit used. See code/pipeline/INPUTS.md for original source credits."
 title: "Replication code and data for Do Better Roads Reduce Poverty: Evidence from a Developing Country Context"
 authors:
-  - name: "Road Quality and Poverty Nexus contributors"
+  - family-names: "Dacuycuy"
+    given-names: "Lawrence"
+  - family-names: "Inoue"
+    given-names: "Makoto"
+    orcid: "https://orcid.org/0009-0000-5967-6900"
+  - family-names: "Martinez"
+    given-names: "Arturo"
+    name-suffix: "Jr."
+  - family-names: "Bulan"
+    given-names: "Joseph Albert Niño"
+  - family-names: "Mag-atas"
+    given-names: "Jayzon"
+  - family-names: "Garonita"
+    given-names: "Oshean Lee Carticiano"
+  - family-names: "Go"
+    given-names: "Eugenia"
 repository-code: "https://github.com/mewewtwo/Road-quality-and-Poverty-Nexus"
 license: CC-BY-4.0

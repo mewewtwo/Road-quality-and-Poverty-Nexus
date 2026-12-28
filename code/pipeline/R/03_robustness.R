@@ -47,8 +47,8 @@ F_LADDER <- dpov ~ ln_iri + pov_base + ln_built_mean + ln_pop2015 + Reg_Name
 D_LADDER <- ~ ln_iri + pov_base + ln_built_mean + ln_pop2015
 ladder_spec <- tribble(
   ~construction_id, ~model, ~outcome,          ~baseline,       ~description,
-  "C0_legacy_SAC",  "SAC",  "dpov_1518",       "pov2015_p",     "Published construction: nearest-neighbour centroid sample of the native 2015 and 2018 grids (EPSG:3857 centroids, as published); SAC as published",
-  "C0_legacy_SDM",  "SDM",  "dpov_1518",       "pov2015_p",     "Published construction, SDM",
+  "C0_legacy_SAC",  "SAC",  "dpov_1518",       "pov2015_p",     "Earlier centroid specification (SAC) using nearest-neighbour samples of the native 2015 and 2018 grids at EPSG:3857 centroids",
+  "C0_legacy_SDM",  "SDM",  "dpov_1518",       "pov2015_p",     "Earlier centroid specification (SDM) using the same native grid samples as the SAC model",
   "C0",             "SDM",  "dpov_C0",         "c0_15",         "Centroid re-extraction in EPSG:4326 from both native grids (no resampling)",
   "C1a",            "SDM",  "dpov_C1a",        "c1_15",         "2018 surface resampled to the 2015 grid, nearest neighbour; baseline = native 2015",
   "C1b",            "SDM",  "dpov_C1b",        "c1_15",         "2018 surface resampled to the 2015 grid, bilinear; baseline = native 2015",
@@ -278,7 +278,7 @@ exposure <- bind_rows(erows)
 export_exposures(exposure, DIR_TAB)
 
 # 5. Generated-outcome Monte Carlo
-# Share a shock within each cell pair and scale it by the annual validation RMSE.
+# Share a shock within each cell pair and use the scenario scales defined in 00_setup.R.
 # err_corr links years. rho_within controls the variance reduction from averaging cells.
 # Perturb both endpoints, rebuild the baseline and change, then record the structural coefficient.
 MC_N <- MC_DRAWS
